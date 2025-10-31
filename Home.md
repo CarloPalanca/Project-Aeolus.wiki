@@ -17,7 +17,7 @@ A smart and lightweight electronic instrumentation and control system featuring 
 ---
 
 ## 📚 Quick Links
-- [Setup Guide](Setup-Guide)  
+- [Setup Guide](🧰-Setup-Guide---Installation)
 - [Hardware Architecture](Hardware-Architecture)  
 - [Usage and Operation](Usage-and-Operation)  
 - [Security and Safety](Security-and-Safety)  
